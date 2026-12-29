@@ -59,6 +59,7 @@ export function Footer() {
                 className={linkClass}
               >
                 WhatsApp
+                <span className="sr-only"> {t("project.opensNewTab")}</span>
               </a>
             </li>
             <li>

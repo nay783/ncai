@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { contactLinks } from "@/data/business";
 import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileMenu } from "./MobileMenu";
@@ -55,12 +56,24 @@ export function Header() {
           </Link>
         </div>
 
+        {/* Mobile: one-tap contact without opening the menu. */}
+        <a
+          href={contactLinks.whatsapp(t("contact.whatsappMessage"))}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="relative z-10 ml-auto inline-flex min-h-10 items-center border border-[var(--rule)] px-4 font-display text-sm font-medium text-paper md:hidden"
+        >
+          {t("nav.contactShort")}
+          <span className="sr-only"> {t("project.opensNewTab")}</span>
+        </a>
+
         <MobileMenu
           links={links}
           ctaLabel={t("cta.start")}
           openLabel={t("nav.open")}
           closeLabel={t("nav.close")}
           languageLabel={t("nav.language")}
+          menuLabel={t("nav.label")}
         />
       </div>
     </header>

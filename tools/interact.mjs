@@ -9,7 +9,7 @@ const ok = (c, m) => console.log(c ? 'PASS' : 'FAIL', m);
 const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
 
 await p.goto(`${base}/en/work/nura-skincare`);
-await p.locator('header').getByRole('link', { name: 'pt', exact: true }).first().click();
+await p.locator('header').getByRole('link', { name: 'Português', exact: true }).first().click();
 await p.waitForURL('**/pt/work/nura-skincare');
 ok(p.url().endsWith('/pt/work/nura-skincare'), 'language switch keeps project slug');
 ok((await p.locator('html').getAttribute('lang')) === 'pt-MZ', 'html lang updates to pt-MZ');

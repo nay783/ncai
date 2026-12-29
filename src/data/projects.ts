@@ -7,6 +7,12 @@ import type { Locale } from "@/i18n/routing";
  */
 export type Localised<T = string> = Record<Locale, T>;
 export type CategoryId = "fitness" | "healthcare" | "commerce" | "platforms";
+/**
+ * How NCAI relates to the business shown. Confirmed by the owner on 2026-12-21.
+ * "concept" = independent study of a real business, not commissioned or approved by it:
+ * no statistics, staff names or identifiable people may appear in its screens.
+ */
+export type Relationship = "client" | "concept";
 
 export type ProjectImage = { src: string; alt: Localised };
 
@@ -22,6 +28,7 @@ export type Project = {
   /** Portuguese display name, when it differs from `name`. */
   namePt?: string;
   category: CategoryId;
+  relationship: Relationship;
   url: string;
   /** Order on the homepage; omit to keep the project off the homepage. */
   featuredOrder?: number;
@@ -50,6 +57,7 @@ export const projects: Project[] = [
     name: "SAAJ Virtual — Application",
     namePt: "SAAJ Virtual — Aplicação",
     category: "platforms",
+    relationship: "client",
     url: "https://saajvirtual.vercel.app/",
     featuredOrder: 1,
     location: { en: "Mozambique", pt: "Moçambique" },
@@ -179,6 +187,7 @@ export const projects: Project[] = [
     name: "SAAJ Virtual — Marketing Website",
     namePt: "SAAJ Virtual — Website",
     category: "platforms",
+    relationship: "client",
     url: "https://saaj-virtual-site.vercel.app/",
     location: { en: "Mozambique", pt: "Moçambique" },
     stack: ["Vite", "Vercel"],
@@ -232,6 +241,7 @@ export const projects: Project[] = [
     slug: "fitness-365",
     name: "365 Fitness",
     category: "fitness",
+    relationship: "client",
     url: "https://365fitness.vercel.app/",
     featuredOrder: 2,
     location: { en: "Repinga, Maputo", pt: "Repinga, Maputo" },
@@ -259,6 +269,7 @@ export const projects: Project[] = [
     slug: "nura-skincare",
     name: "Nura Skincare",
     category: "commerce",
+    relationship: "concept",
     url: "https://nura-skincare-t8te.vercel.app/",
     featuredOrder: 3,
     location: { en: "Mozambique", pt: "Moçambique" },
@@ -286,6 +297,7 @@ export const projects: Project[] = [
     slug: "clinica-do-povo",
     name: "Clínica do Povo",
     category: "healthcare",
+    relationship: "concept",
     url: "https://clinic-website-redesign-lime.vercel.app/",
     featuredOrder: 4,
     location: { en: "Micadjuine, Maputo", pt: "Micadjuine, Maputo" },
@@ -305,7 +317,6 @@ export const projects: Project[] = [
     hero: img("clinica-do-povo", "hero", "Clínica do Povo homepage with the headline Cuidar de si é a nossa missão.", "Página inicial da Clínica do Povo com o título Cuidar de si é a nossa missão."),
     gallery: [
       img("clinica-do-povo", "services", "Services section with tabs and a photograph of a clinician.", "Secção de serviços com separadores e fotografia de uma profissional de saúde."),
-      img("clinica-do-povo", "community", "About section with a community photograph.", "Secção sobre a clínica com fotografia da comunidade."),
     ],
     mobile: img("clinica-do-povo", "mobile", "Clínica do Povo website on a phone.", "Website da Clínica do Povo num telemóvel."),
   },
@@ -313,6 +324,7 @@ export const projects: Project[] = [
     slug: "sugarbites-by-saaya",
     name: "Sugarbites By Saaya",
     category: "commerce",
+    relationship: "concept",
     url: "https://sugarbites-by-saaya.vercel.app/",
     featuredOrder: 5,
     location: { en: "Maputo", pt: "Maputo" },
@@ -339,6 +351,7 @@ export const projects: Project[] = [
     slug: "vieiras-gym",
     name: "Vieira's Gym",
     category: "fitness",
+    relationship: "client",
     url: "https://vieiras-gym-s9vp.vercel.app/",
     location: { en: "Maputo and Matola", pt: "Maputo e Matola" },
     summary: {
@@ -364,6 +377,7 @@ export const projects: Project[] = [
     slug: "olympia-gym",
     name: "Olympia Gym",
     category: "fitness",
+    relationship: "client",
     url: "https://olympiagym-phi.vercel.app/",
     location: { en: "Polana Cimento B, Maputo", pt: "Polana Cimento B, Maputo" },
     stack: ["Next.js", "Vercel"],
@@ -390,6 +404,7 @@ export const projects: Project[] = [
     slug: "ir-fitness",
     name: "IR Fitness",
     category: "fitness",
+    relationship: "client",
     url: "https://irfitness.vercel.app/",
     location: { en: "Maputo", pt: "Maputo" },
     stack: ["Next.js", "Vercel"],
@@ -416,6 +431,7 @@ export const projects: Project[] = [
     slug: "cda",
     name: "CDA",
     category: "healthcare",
+    relationship: "concept",
     url: "https://preview-health-flow.lovable.app/",
     location: { en: "Maputo", pt: "Maputo" },
     summary: {
@@ -441,6 +457,7 @@ export const projects: Project[] = [
     slug: "clinica-da-familia",
     name: "Clínica da Família",
     category: "healthcare",
+    relationship: "concept",
     url: "https://v0-clinica-da-familia-website-tan.vercel.app/",
     location: { en: "Matola-Rio", pt: "Matola-Rio" },
     stack: ["Next.js", "Vercel"],
@@ -458,7 +475,6 @@ export const projects: Project[] = [
     },
     hero: img("clinica-da-familia", "hero", "Clínica da Família homepage with a large headline over a photograph of the building.", "Página inicial da Clínica da Família com um grande título sobre uma fotografia do edifício."),
     gallery: [
-      img("clinica-da-familia", "services", "Three service cards on a dark background.", "Três cartões de serviços sobre fundo escuro."),
       img("clinica-da-familia", "faq", "Frequently asked questions accordion.", "Perguntas frequentes em acordeão."),
     ],
     mobile: img("clinica-da-familia", "mobile", "Clínica da Família website on a phone.", "Website da Clínica da Família num telemóvel."),
@@ -469,6 +485,8 @@ export const categoryIds: CategoryId[] = ["fitness", "healthcare", "commerce", "
 
 export const projectName = (project: Project, locale: Locale) =>
   locale === "pt" ? (project.namePt ?? project.name) : project.name;
+
+export const isConcept = (project: Project) => project.relationship === "concept";
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
 

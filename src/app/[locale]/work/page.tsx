@@ -18,7 +18,7 @@ export default async function WorkPage({ params }: LocaleParams) {
     slug: p.slug,
     name: projectName(p, locale),
     category: p.category,
-    categoryLabel: t(`categories.${p.category}`),
+    categoryLabel: `${t(`categories.${p.category}`)} · ${t(`relationship.${p.relationship}`)}`,
     image: p.hero.src,
     alt: p.hero.alt[locale],
     summary: p.summary[locale],

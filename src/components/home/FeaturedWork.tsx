@@ -38,7 +38,7 @@ export function FeaturedWork() {
               <ProjectCard
                 project={project}
                 locale={locale}
-                categoryLabel={t(`categories.${project.category}`)}
+                categoryLabel={`${t(`categories.${project.category}`)} · ${t(`relationship.${project.relationship}`)}`}
                 sizes={layout[i]?.sizes ?? "100vw"}
               />
             </div>

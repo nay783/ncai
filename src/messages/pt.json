@@ -2,7 +2,7 @@
   "meta": {
     "siteName": "NCAI Consultorias e Serviços, EI",
     "home": { "title": "NCAI | Websites, Aplicações Web e Plataformas Digitais", "description": "A NCAI cria websites, plataformas digitais e aplicações à medida, transformando ideias ambiciosas em experiências reais. Em Moçambique." },
-    "work": { "title": "Projectos | NCAI", "description": "Websites, lojas online e plataformas digitais desenhados e desenvolvidos pela NCAI para marcas de fitness, saúde e consumo." },
+    "work": { "title": "Projectos | NCAI", "description": "Websites, lojas online e plataformas digitais da NCAI: projectos para clientes e conceitos independentes nas áreas de fitness, saúde e comércio." },
     "services": { "title": "Serviços | NCAI", "description": "Design e desenvolvimento de websites, aplicações web à medida, plataformas digitais, design UI/UX e desenvolvimento de produtos digitais." },
     "about": { "title": "Sobre | NCAI", "description": "Como a NCAI aborda o design, o desenvolvimento e a colaboração para transformar ideias em experiências digitais funcionais." },
     "contact": { "title": "Contacto | NCAI", "description": "Conte à NCAI o que pretende criar. Inicie a conversa no WhatsApp ou por email." },
@@ -12,7 +12,7 @@
   "skipLink": "Saltar para o conteúdo",
   "nav": {
     "label": "Navegação principal", "home": "Página inicial da NCAI", "work": "Projectos", "services": "Serviços", "about": "Sobre", "contact": "Contacto",
-    "open": "Abrir menu", "close": "Fechar menu", "language": "Idioma", "switchTo": "View in English", "switchShort": "EN"
+    "open": "Abrir menu", "close": "Fechar menu", "language": "Idioma", "switchTo": "View in English", "switchShort": "EN", "contactShort": "WhatsApp"
   },
   "cta": { "start": "Iniciar um Projecto", "explore": "Explorar Projectos", "viewAll": "Ver Todos os Projectos", "whatsapp": "Conversar no WhatsApp", "email": "Enviar um Email", "call": "Ligar" },
   "home": {
@@ -34,10 +34,10 @@
       "title": "Traga a sua visão. Nós ajudamos a encontrar o caminho.",
       "body": "Criar algo digital pode parecer esmagador, sobretudo quando é tão importante para si. Começamos por ouvir, explicamos tudo em linguagem simples e tratamos do design e do desenvolvimento consigo.",
       "proofTitle": "Veja por si mesmo.",
-      "proofBody": "Cada projecto do nosso portefólio é um website ou aplicação real, disponível online. Abra-os, utilize-os e avalie o trabalho por si."
+      "proofBody": "Cada projecto do nosso portefólio é um website ou aplicação em funcionamento. Todos estão identificados: feitos para um cliente, ou conceitos independentes da NCAI. Abra-os, utilize-os e avalie o trabalho por si."
     },
     "services": { "label": "Serviços", "title": "Tudo o que precisa para dar vida à sua visão digital." },
-    "work": { "label": "Projectos seleccionados", "title": "Ideias que ganham vida.", "body": "Uma selecção de onze projectos nas áreas de saúde, fitness, comércio e plataformas digitais." },
+    "work": { "label": "Projectos seleccionados", "title": "Ideias que ganham vida.", "body": "Projectos para clientes e conceitos independentes nas áreas de saúde, fitness, comércio e plataformas digitais." },
     "plan": {
       "label": "O plano",
       "title": "Da visão à realidade. Em três passos simples.",
@@ -60,16 +60,18 @@
   "work": {
     "label": "Projectos",
     "title": "Ideias que ganham vida.",
-    "body": "Onze projectos reais nas áreas de fitness, saúde, comércio e plataformas digitais. Todos estão disponíveis online para explorar.",
+    "body": "Projectos para clientes e conceitos independentes nas áreas de fitness, saúde, comércio e plataformas digitais. Todos estão online e identificados, para saber qual é qual.",
     "filterLabel": "Filtrar projectos por categoria",
     "all": "Todos os Projectos",
     "count": "{count, plural, one {# projecto} other {# projectos}}",
     "empty": "Ainda não existem projectos nesta categoria."
   },
+  "relationship": { "client": "Projecto para cliente", "concept": "Conceito independente" },
   "categories": { "fitness": "Fitness e Bem-estar", "healthcare": "Saúde", "commerce": "Marcas e Comércio", "platforms": "Plataformas Digitais" },
   "project": {
     "backToWork": "Todos os projectos", "overview": "Visão geral", "features": "O que a experiência inclui", "technology": "Tecnologia",
-    "category": "Categoria", "location": "Localização", "visit": "Visitar Website", "visitApp": "Abrir a Aplicação", "visitSite": "Visitar o Website",
+    "category": "Categoria", "relationship": "Tipo", "location": "Localização", "visitConcept": "Ver o Conceito",
+    "conceptNote": "Conceito independente da NCAI. Não foi encomendado por {name} nem tem qualquer ligação a esta entidade. É apresentado para demonstrar o nosso trabalho de design e desenvolvimento, e será removido se tal nos for pedido.", "visit": "Visitar Website", "visitApp": "Abrir a Aplicação", "visitSite": "Visitar o Website",
     "next": "Próximo projecto", "gallery": "Ecrãs", "mobile": "No telemóvel", "liveLabel": "Projecto online",
     "journeyLabel": "O percurso", "journeyTitle": "De uma pergunta difícil ao passo seguinte.",
     "relationLabel": "Duas partes, uma experiência", "relationTitle": "Um website que explica. Uma aplicação que responde.",
@@ -79,7 +81,7 @@
   "services": {
     "label": "Serviços",
     "title": "Tudo o que precisa para dar vida à sua visão digital.",
-    "body": "Cinco formas de o ajudarmos a transformar uma ideia numa experiência digital funcional. Cada uma é demonstrada com trabalho real.",
+    "body": "Cinco formas de o ajudarmos a transformar uma ideia numa experiência digital funcional. Cada uma é demonstrada com trabalho que pode abrir e explorar.",
     "includes": "O que pode incluir",
     "seeWork": "Veja nos nossos projectos"
   },
@@ -113,10 +115,11 @@
   "privacy": {
     "label": "Legal",
     "title": "Política de Privacidade",
-    "updated": "Última actualização: Novembro de 2026",
+    "updated": "Última actualização: Dezembro de 2026",
     "sections": [
       { "title": "Quem somos", "body": "Este website pertence à NCAI Consultorias e Serviços, EI, um negócio em Moçambique." },
-      { "title": "O que este website recolhe", "body": "Este website não tem formulário de contacto, contas de utilizador nem ferramentas de análise ou publicidade, e não lhe pede informação pessoal. Não utiliza cookies de rastreamento." },
+      { "title": "O que este website recolhe", "body": "Este website não tem formulário de contacto nem contas de utilizador, e não lhe pede informação pessoal. Não tem ferramentas de publicidade e não utiliza cookies de rastreamento." },
+      { "title": "Estatísticas de visitas", "body": "Utilizamos o Vercel Web Analytics e o Speed Insights para contar visitas, saber que páginas são lidas e medir a rapidez com que carregam. Não utilizam cookies e não o identificam nem o seguem noutros websites. Contamos também os cliques nas ligações de WhatsApp, email e telefone, sem registar nada do que escreve." },
       { "title": "Dados técnicos", "body": "Como a maioria dos websites, é disponibilizado por um fornecedor de alojamento, actualmente a Vercel, cujos sistemas podem processar informação técnica, como o endereço IP e o tipo de navegador, para disponibilizar o website em segurança." },
       { "title": "Quando nos contacta", "body": "Se nos contactar por WhatsApp, email ou telefone, recebemos a informação que decidir partilhar e utilizamo-la apenas para responder e falar sobre o seu projecto. Essas conversas passam também pelo fornecedor do respectivo serviço, de acordo com os seus próprios termos de privacidade." },
       { "title": "Ligações para outros websites", "body": "O nosso portefólio inclui ligações para websites que não operamos. Cada um tem as suas próprias práticas de privacidade." },

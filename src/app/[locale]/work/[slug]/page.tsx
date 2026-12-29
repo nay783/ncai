@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ExternalButton } from "@/components/ui/ButtonLink";
 import { FinalCta } from "@/components/ui/FinalCta";
-import { getProject, nextProject, projectName, projects } from "@/data/projects";
+import { getProject, isConcept, nextProject, projectName, projects } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { resolveLocale } from "@/lib/page";
@@ -53,6 +53,7 @@ export default async function CaseStudyPage({ params }: Props) {
   const newTab = t("project.opensNewTab");
   const appLink = isApp ? project : companion;
   const siteLink = isApp ? companion : project;
+  const concept = isConcept(project);
 
   return (
     <article>
@@ -63,11 +64,22 @@ export default async function CaseStudyPage({ params }: Props) {
           </Link>
           <h1 className="type-mega mt-8 max-w-[14ch]">{projectName(project, locale)}</h1>
           <div className="grid-12 mt-10 gap-y-8">
-            <p className="type-lead col-span-12 lg:col-span-7">{project.summary[locale]}</p>
+            <div className="col-span-12 lg:col-span-7">
+              <p className="type-lead">{project.summary[locale]}</p>
+              {concept ? (
+                <p className="mt-6 max-w-[60ch] border-l border-[var(--rule)] pl-4 text-[0.9375rem] text-ash">
+                  {t("project.conceptNote", { name: project.name })}
+                </p>
+              ) : null}
+            </div>
             <dl className="col-span-12 grid grid-cols-2 gap-6 lg:col-span-4 lg:col-start-9">
               <div>
                 <dt className="label">{t("project.category")}</dt>
                 <dd className="mt-1">{t(`categories.${project.category}`)}</dd>
+              </div>
+              <div>
+                <dt className="label">{t("project.relationship")}</dt>
+                <dd className="mt-1">{t(`relationship.${project.relationship}`)}</dd>
               </div>
               {project.location ? (
                 <div>
@@ -109,7 +121,7 @@ export default async function CaseStudyPage({ params }: Props) {
             </div>
             <div className="mt-10">
               <ExternalButton href={project.url} variant="solid" newTabLabel={newTab}>
-                {isApp ? t("project.visitApp") : t("project.visit")}
+                {isApp ? t("project.visitApp") : concept ? t("project.visitConcept") : t("project.visit")}
               </ExternalButton>
             </div>
           </div>
@@ -137,7 +149,10 @@ export default async function CaseStudyPage({ params }: Props) {
           <div className="wrap">
             <p className="label">{t("project.journeyLabel")}</p>
             <h2 className="type-display mt-6 max-w-[16ch]">{t("project.journeyTitle")}</h2>
-            <ol className="-mx-[var(--gutter)] mt-[clamp(3rem,6vw,5rem)] flex snap-x gap-6 overflow-x-auto px-[var(--gutter)] pb-4">
+            <ol
+              tabIndex={0}
+              aria-label={t("project.journeyLabel")}
+              className="-mx-[var(--gutter)] mt-[clamp(3rem,6vw,5rem)] flex snap-x gap-6 overflow-x-auto px-[var(--gutter)] pb-4 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-[-1px] focus-visible:outline-[var(--fg)]">
               {project.journey.map((step, i) => (
                 <li
                   key={step.image.src}

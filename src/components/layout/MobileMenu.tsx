@@ -11,9 +11,10 @@ type Props = {
   openLabel: string;
   closeLabel: string;
   languageLabel: string;
+  menuLabel: string;
 };
 
-export function MobileMenu({ links, ctaLabel, openLabel, closeLabel, languageLabel }: Props) {
+export function MobileMenu({ links, ctaLabel, openLabel, closeLabel, languageLabel, menuLabel }: Props) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const toggle = useRef<HTMLButtonElement>(null);
@@ -23,15 +24,34 @@ export function MobileMenu({ links, ctaLabel, openLabel, closeLabel, languageLab
     if (!open) return;
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+    // Keep keyboard and screen-reader focus inside the open menu.
+    const outside = [document.getElementById("main"), document.querySelector("body > footer, footer")]
+      .filter((el): el is HTMLElement => el instanceof HTMLElement);
+    outside.forEach((el) => (el.inert = true));
+    const panel = document.getElementById("mobile-menu");
+    panel?.querySelector<HTMLElement>("a")?.focus();
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setOpen(false);
         toggle.current?.focus();
+        return;
+      }
+      if (e.key !== "Tab" || !panel || !toggle.current) return;
+      const items = [toggle.current, ...panel.querySelectorAll<HTMLElement>("a[href], button")];
+      const first = items[0]!;
+      const last = items[items.length - 1]!;
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
       }
     };
     window.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = prev;
+      outside.forEach((el) => (el.inert = false));
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);
@@ -56,6 +76,9 @@ export function MobileMenu({ links, ctaLabel, openLabel, closeLabel, languageLab
 
       <div
         id="mobile-menu"
+        role="dialog"
+        aria-modal="true"
+        aria-label={menuLabel}
         hidden={!open}
         className="on-dark fixed inset-0 overflow-y-auto px-[var(--gutter)] pb-8 pt-[calc(var(--header-h)+2rem)]"
       >

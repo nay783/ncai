@@ -4,6 +4,8 @@ import { useLocale } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
+const names: Record<string, string> = { en: "English", pt: "Português" };
+
 /** Keeps the visitor on the equivalent page, including project slugs. */
 export function LanguageSwitcher({
   label,
@@ -28,6 +30,8 @@ export function LanguageSwitcher({
             href={pathname}
             locale={l}
             hrefLang={l}
+            lang={l === "pt" ? "pt-MZ" : "en"}
+            aria-label={names[l]}
             onClick={onNavigate}
             aria-current={l === locale ? "true" : undefined}
             className={`inline-flex min-h-11 min-w-9 items-center justify-center uppercase transition-colors ${

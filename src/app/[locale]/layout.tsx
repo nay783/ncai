@@ -4,8 +4,11 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { ContactTracker } from "@/components/ui/ContactTracker";
 import { RevealObserver } from "@/components/ui/RevealObserver";
 import { business } from "@/data/business";
 import { routing } from "@/i18n/routing";
@@ -101,6 +104,9 @@ export default async function LocaleLayout({ children, params }: Props) {
           <main id="main" className="overflow-x-clip">{children}</main>
           <Footer />
           <RevealObserver />
+          <ContactTracker />
+          <Analytics />
+          <SpeedInsights />
         </NextIntlClientProvider>
       </body>
     </html>
