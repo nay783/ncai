@@ -5,16 +5,16 @@
     "work": { "title": "Work | NCAI", "description": "Websites, storefronts and digital platforms by NCAI: client projects and independent concepts across fitness, healthcare and commerce." },
     "services": { "title": "Services | NCAI", "description": "Website design and development, custom web applications, digital platforms, UI/UX design and digital product development." },
     "about": { "title": "About | NCAI", "description": "How NCAI approaches design, development and collaboration to turn ideas into working digital experiences." },
-    "contact": { "title": "Contact | NCAI", "description": "Tell NCAI what you are building. Start the conversation on WhatsApp or by email." },
+    "contact": { "title": "Contact | NCAI", "description": "Tell NCAI what you are building. Book a free 45-minute discovery call or write to us by email." },
     "privacy": { "title": "Privacy Policy | NCAI", "description": "How the NCAI website handles information, and how to contact us about privacy." },
     "caseStudySuffix": "Case study | NCAI"
   },
   "skipLink": "Skip to content",
   "nav": {
     "label": "Main navigation", "home": "NCAI home", "work": "Work", "services": "Services", "about": "About", "contact": "Contact",
-    "open": "Open menu", "close": "Close menu", "language": "Language", "switchTo": "Ver em português", "switchShort": "PT", "contactShort": "WhatsApp"
+    "open": "Open menu", "close": "Close menu", "language": "Language", "switchTo": "Ver em português", "switchShort": "PT", "contactShort": "Book a call"
   },
-  "cta": { "start": "Start a Project", "explore": "Explore Our Work", "viewAll": "View All Projects", "whatsapp": "Chat on WhatsApp", "email": "Send an Email", "call": "Call us" },
+  "cta": { "start": "Start a Project", "explore": "Explore Our Work", "viewAll": "View All Projects", "email": "Send an Email", "book": "Book a Discovery Call" },
   "home": {
     "heroTitle": "Your ideas deserve more than a <strike>template</strike>.",
     "heroDescription": "We design and develop distinctive websites, digital platforms, and applications that bring ambitious ideas to life.",
@@ -103,10 +103,8 @@
     "label": "Contact",
     "title": "Let's bring your idea to life.",
     "body": "Tell us what you're building. We'll help you explore the next steps.",
-    "whatsappHint": "The quickest way to start a conversation.",
-    "emailHint": "Best for sharing more detail.",
-    "phoneLabel": "Prefer to talk?",
-    "whatsappMessage": "Hello NCAI, I would like to talk about a project."
+    "bookHint": "A free 45-minute video call to talk through your project.",
+    "emailHint": "Best for sharing more detail."
   },
   "footer": {
     "tagline": "Your business has a vision. We help bring it to life through thoughtful design and technology.",
@@ -119,9 +117,9 @@
     "sections": [
       { "title": "Who we are", "body": "This website belongs to NCAI Consultorias e Serviços, EI, a business in Mozambique." },
       { "title": "What this website collects", "body": "This website has no contact form and no user accounts, and it does not ask you for personal information. It has no advertising tools and does not set cookies for tracking." },
-      { "title": "Visit statistics", "body": "We use Vercel Web Analytics and Speed Insights to count visits, see which pages are read and measure how quickly pages load. They do not use cookies and do not identify you or follow you across other websites. We also count clicks on our WhatsApp, email and phone links, without recording anything you write." },
+      { "title": "Visit statistics", "body": "We use Vercel Web Analytics and Speed Insights to count visits, see which pages are read and measure how quickly pages load. They do not use cookies and do not identify you or follow you across other websites. We also count clicks on our call-booking and email links, without recording anything you write." },
       { "title": "Technical data", "body": "Like most websites, it is delivered by a hosting provider, currently Vercel, whose systems may process technical information such as your IP address and browser type in order to deliver the site securely." },
-      { "title": "When you contact us", "body": "If you contact us on WhatsApp, by email or by phone, we receive the information you choose to share and use it only to reply and to discuss your project. Those conversations also pass through the provider of that service, under its own privacy terms." },
+      { "title": "When you contact us", "body": "If you book a call or write to us by email, we receive the information you choose to share and use it only to reply and to discuss your project. Bookings are handled by Cal.com and calls take place on Google Meet, under their own privacy terms." },
       { "title": "Links to other websites", "body": "Our portfolio links to websites that we do not operate. Each one has its own privacy practices." },
       { "title": "Your choices", "body": "You can ask us what information we hold from your messages, or ask us to correct or delete it, by writing to the email address below." },
       { "title": "Changes", "body": "If this policy changes, we will update this page and the date above." }

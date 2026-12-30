@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Mail } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { business, contactLinks } from "@/data/business";
 import { pageMetadata, resolveLocale, type LocaleParams } from "@/lib/page";
@@ -14,10 +14,10 @@ export default async function ContactPage({ params }: LocaleParams) {
 
   const options = [
     {
-      href: contactLinks.whatsapp(t("contact.whatsappMessage")),
-      label: t("cta.whatsapp"),
-      hint: t("contact.whatsappHint"),
-      Icon: MessageCircle,
+      href: contactLinks.booking,
+      label: t("cta.book"),
+      hint: t("contact.bookHint"),
+      Icon: CalendarDays,
       newTab: true,
       light: true,
     },
@@ -69,13 +69,6 @@ export default async function ContactPage({ params }: LocaleParams) {
             </a>
           ))}
         </div>
-
-        <p className="mt-8 text-ash">
-          {t("contact.phoneLabel")}{" "}
-          <a href={contactLinks.phone} className="link-line inline-block py-1 text-paper">
-            {business.phoneDisplay}
-          </a>
-        </p>
       </div>
     </section>
   );

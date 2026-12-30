@@ -31,14 +31,22 @@ for (const [name, count] of [['Fitness & Wellness', 4], ['Healthcare', 3], ['Bra
 await p.goto(`${base}/en`);
 ok((await p.locator('main a[href*="/work/"]:has(img)').count()) === 5, 'homepage shows 5 of 11 projects');
 
-for (const [locale, words] of [['en', 'Hello NCAI'], ['pt', 'Olá NCAI']]) {
+for (const locale of ['en', 'pt']) {
   await p.goto(`${base}/${locale}/contact`);
-  const href = await p.locator('main a[href*="wa.me"]').getAttribute('href');
-  ok(href.startsWith('https://wa.me/258846571529') && decodeURIComponent(href).includes(words), `${locale} WhatsApp: ${decodeURIComponent(href)}`);
+  ok((await p.locator('main a[href="https://cal.com/naylton-chilundo-bex8ob/ncai-discovery-call"]').count()) === 1, `${locale} Book a Call link`);
+  ok((await p.locator('a[href*="wa.me"], a[href^="tel:"]').count()) === 0, `${locale} no WhatsApp or phone link anywhere`);
+  ok(!(await p.content()).includes('846571529'), `${locale} phone number not in the page`);
   ok((await p.locator('main a[href="mailto:ncai.servicos@gmail.com"]').count()) === 1, `${locale} email link`);
-  ok((await p.locator('main a[href="tel:+258846571529"]').count()) === 1, `${locale} phone link`);
   ok((await p.locator('form').count()) === 0, `${locale} has no form`);
 }
+
+// Unprefixed routes reach the locale proxy and redirect, instead of 404 (proxy matcher fix).
+for (const path of ['/work', '/services', '/contact', '/work/saaj-virtual-website']) {
+  const res = await p.goto(`${base}${path}`);
+  ok(res.status() === 200 && new URL(p.url()).pathname === `/en${path}`, `${path} redirects to /en${path} (${res.status()} ${new URL(p.url()).pathname})`);
+}
+const asset = await p.request.get(`${base}/google1d14c5582f3f0023.html`);
+ok(asset.status() === 200 && !asset.url().includes('/en/'), 'files with an extension still bypass the proxy');
 
 await p.goto(`${base}/en/work`);
 await p.keyboard.press('Tab');

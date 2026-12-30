@@ -58,10 +58,10 @@ export function Header() {
 
         {/* Mobile: one-tap contact without opening the menu. */}
         <a
-          href={contactLinks.whatsapp(t("contact.whatsappMessage"))}
+          href={contactLinks.booking}
           target="_blank"
           rel="noopener noreferrer"
-          className="relative z-10 ml-auto inline-flex min-h-10 items-center border border-[var(--rule)] px-4 font-display text-sm font-medium text-paper md:hidden"
+          className="relative z-10 ml-auto inline-flex min-h-10 items-center whitespace-nowrap border border-[var(--rule)] px-4 font-display text-sm font-medium text-paper md:hidden"
         >
           {t("nav.contactShort")}
           <span className="sr-only"> {t("project.opensNewTab")}</span>

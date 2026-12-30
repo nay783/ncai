@@ -64,7 +64,6 @@ const organisationJsonLd = {
   url: siteUrl,
   logo: `${siteUrl}/images/branding/ncai-logo-original.jpg`,
   email: business.email,
-  telephone: business.phoneE164,
   address: { "@type": "PostalAddress", addressCountry: business.countryCode },
 };
 

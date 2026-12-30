@@ -5,16 +5,12 @@ export const business = {
   country: "Mozambique",
   countryCode: "MZ",
   email: "ncai.servicos@gmail.com",
-  phoneDisplay: "+258 84 657 1529",
-  phoneE164: "+258846571529",
-  whatsappNumber: "258846571529",
 } as const;
+
+/** Free 45-minute NCAI Discovery Call on Cal.com (event type 8454825). Phone and WhatsApp are not shown publicly. */
+export const bookingUrl = "https://cal.com/naylton-chilundo-bex8ob/ncai-discovery-call";
 
 export const contactLinks = {
   email: `mailto:${business.email}`,
-  phone: `tel:${business.phoneE164}`,
-  whatsapp(text?: string) {
-    const base = `https://wa.me/${business.whatsappNumber}`;
-    return text ? `${base}?text=${encodeURIComponent(text)}` : base;
-  },
+  booking: bookingUrl,
 };

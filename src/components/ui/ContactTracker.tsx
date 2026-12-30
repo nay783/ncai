@@ -4,7 +4,7 @@ import { track } from "@vercel/analytics";
 import { useEffect } from "react";
 
 /**
- * Counts clicks on contact links (WhatsApp, email, phone) with Vercel Web Analytics.
+ * Counts clicks on contact links (call booking, email) with Vercel Web Analytics.
  * Only the channel and the page path are sent: never the message text or any address.
  */
 export function ContactTracker() {
@@ -13,13 +13,11 @@ export function ContactTracker() {
       const link = (e.target as Element | null)?.closest?.("a[href]");
       if (!(link instanceof HTMLAnchorElement)) return;
       const href = link.href;
-      const channel = href.startsWith("https://wa.me/")
-        ? "whatsapp"
+      const channel = href.startsWith("https://cal.com/")
+        ? "booking"
         : href.startsWith("mailto:")
           ? "email"
-          : href.startsWith("tel:")
-            ? "phone"
-            : null;
+          : null;
       if (channel) track("contact_click", { channel, path: window.location.pathname });
     };
     document.addEventListener("click", onClick, { capture: true });

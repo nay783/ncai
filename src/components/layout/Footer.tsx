@@ -53,23 +53,18 @@ export function Footer() {
           <ul className="mt-4 space-y-2">
             <li>
               <a
-                href={contactLinks.whatsapp()}
+                href={contactLinks.booking}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={linkClass}
               >
-                WhatsApp
+                {t("cta.book")}
                 <span className="sr-only"> {t("project.opensNewTab")}</span>
               </a>
             </li>
             <li>
               <a href={contactLinks.email} className={`${linkClass} break-all`}>
                 {business.email}
-              </a>
-            </li>
-            <li>
-              <a href={contactLinks.phone} className={linkClass}>
-                {business.phoneDisplay}
               </a>
             </li>
           </ul>

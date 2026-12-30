@@ -5,16 +5,16 @@
     "work": { "title": "Projectos | NCAI", "description": "Websites, lojas online e plataformas digitais da NCAI: projectos para clientes e conceitos independentes nas áreas de fitness, saúde e comércio." },
     "services": { "title": "Serviços | NCAI", "description": "Design e desenvolvimento de websites, aplicações web à medida, plataformas digitais, design UI/UX e desenvolvimento de produtos digitais." },
     "about": { "title": "Sobre | NCAI", "description": "Como a NCAI aborda o design, o desenvolvimento e a colaboração para transformar ideias em experiências digitais funcionais." },
-    "contact": { "title": "Contacto | NCAI", "description": "Conte à NCAI o que pretende criar. Inicie a conversa no WhatsApp ou por email." },
+    "contact": { "title": "Contacto | NCAI", "description": "Conte à NCAI o que pretende criar. Marque uma chamada de descoberta gratuita de 45 minutos ou escreva-nos por email." },
     "privacy": { "title": "Política de Privacidade | NCAI", "description": "Como o website da NCAI trata a informação e como nos contactar sobre privacidade." },
     "caseStudySuffix": "Estudo de caso | NCAI"
   },
   "skipLink": "Saltar para o conteúdo",
   "nav": {
     "label": "Navegação principal", "home": "Página inicial da NCAI", "work": "Projectos", "services": "Serviços", "about": "Sobre", "contact": "Contacto",
-    "open": "Abrir menu", "close": "Fechar menu", "language": "Idioma", "switchTo": "View in English", "switchShort": "EN", "contactShort": "WhatsApp"
+    "open": "Abrir menu", "close": "Fechar menu", "language": "Idioma", "switchTo": "View in English", "switchShort": "EN", "contactShort": "Marcar"
   },
-  "cta": { "start": "Iniciar um Projecto", "explore": "Explorar Projectos", "viewAll": "Ver Todos os Projectos", "whatsapp": "Conversar no WhatsApp", "email": "Enviar um Email", "call": "Ligar" },
+  "cta": { "start": "Iniciar um Projecto", "explore": "Explorar Projectos", "viewAll": "Ver Todos os Projectos", "email": "Enviar um Email", "book": "Marcar uma Chamada de Descoberta" },
   "home": {
     "heroTitle": "As suas ideias merecem mais do que um <strike>modelo pronto</strike>.",
     "heroDescription": "Criamos websites, plataformas digitais e aplicações à medida, transformando ideias ambiciosas em experiências reais.",
@@ -103,10 +103,8 @@
     "label": "Contacto",
     "title": "Vamos dar vida à sua ideia.",
     "body": "Conte-nos o que pretende criar. Vamos ajudá-lo a definir os próximos passos.",
-    "whatsappHint": "A forma mais rápida de iniciar uma conversa.",
-    "emailHint": "Ideal para partilhar mais detalhes.",
-    "phoneLabel": "Prefere falar?",
-    "whatsappMessage": "Olá NCAI, gostaria de falar sobre um projecto."
+    "bookHint": "Uma videochamada gratuita de 45 minutos para falar sobre o seu projecto.",
+    "emailHint": "Ideal para partilhar mais detalhes."
   },
   "footer": {
     "tagline": "O seu negócio tem uma visão. Ajudamos a dar-lhe vida com design e tecnologia bem pensados.",
@@ -119,9 +117,9 @@
     "sections": [
       { "title": "Quem somos", "body": "Este website pertence à NCAI Consultorias e Serviços, EI, um negócio em Moçambique." },
       { "title": "O que este website recolhe", "body": "Este website não tem formulário de contacto nem contas de utilizador, e não lhe pede informação pessoal. Não tem ferramentas de publicidade e não utiliza cookies de rastreamento." },
-      { "title": "Estatísticas de visitas", "body": "Utilizamos o Vercel Web Analytics e o Speed Insights para contar visitas, saber que páginas são lidas e medir a rapidez com que carregam. Não utilizam cookies e não o identificam nem o seguem noutros websites. Contamos também os cliques nas ligações de WhatsApp, email e telefone, sem registar nada do que escreve." },
+      { "title": "Estatísticas de visitas", "body": "Utilizamos o Vercel Web Analytics e o Speed Insights para contar visitas, saber que páginas são lidas e medir a rapidez com que carregam. Não utilizam cookies e não o identificam nem o seguem noutros websites. Contamos também os cliques nas ligações de marcação e de email, sem registar nada do que escreve." },
       { "title": "Dados técnicos", "body": "Como a maioria dos websites, é disponibilizado por um fornecedor de alojamento, actualmente a Vercel, cujos sistemas podem processar informação técnica, como o endereço IP e o tipo de navegador, para disponibilizar o website em segurança." },
-      { "title": "Quando nos contacta", "body": "Se nos contactar por WhatsApp, email ou telefone, recebemos a informação que decidir partilhar e utilizamo-la apenas para responder e falar sobre o seu projecto. Essas conversas passam também pelo fornecedor do respectivo serviço, de acordo com os seus próprios termos de privacidade." },
+      { "title": "Quando nos contacta", "body": "Se marcar uma chamada ou nos escrever por email, recebemos a informação que decidir partilhar e utilizamo-la apenas para responder e falar sobre o seu projecto. As marcações são geridas pelo Cal.com e as chamadas decorrem no Google Meet, de acordo com os seus próprios termos de privacidade." },
       { "title": "Ligações para outros websites", "body": "O nosso portefólio inclui ligações para websites que não operamos. Cada um tem as suas próprias práticas de privacidade." },
       { "title": "As suas escolhas", "body": "Pode perguntar-nos que informação guardamos das suas mensagens, ou pedir que a corrijamos ou eliminemos, escrevendo para o endereço de email abaixo." },
       { "title": "Alterações", "body": "Se esta política mudar, actualizaremos esta página e a data acima." }
